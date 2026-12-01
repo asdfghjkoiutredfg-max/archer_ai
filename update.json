@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "apkUrl": "https://github.com/asdfghjkoiutredfg-max/archer_ai/releases/download/v0.4.1/ARCHER.apk",
+  "sha256": "0e4d2e5fa9d9630ed9ed551b84f4027b742fcd934ef0e167d09d28db21188015",
+  "notes": "Bengali digit calculator fix + automatic free internet mode (Wikipedia / DuckDuckGo, no API key)."
+}
